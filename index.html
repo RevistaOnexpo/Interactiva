@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Redirigiendo…</title>
+  <script>
+    const ua = navigator.userAgent || '';
+    if (/android/i.test(ua)) {
+      window.location.href =
+        'https://play.google.com/store/apps/details?id=com.imagenyletra.onexpo.android&hl=es_MX';
+    } else if (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) {
+      window.location.href =
+        'https://apps.apple.com/mx/app/revista-onexpo/id1311649281';
+    } else {
+      // fallback web o página informativa
+      window.location.href = 'https://www.revistaonexpo.com.mx';
+    }
+  </script>
+</head>
+<body>
+  <p>Redirigiendo…</p>
+  <p>
+    Si no te redirige en breve, usa estos enlaces:
+    <a href="https://play.google.com/store/apps/details?id=com.imagenyletra.onexpo.android&hl=es_MX">Google Play</a> |
+    <a href="https://apps.apple.com/mx/app/revista-onexpo/id1311649281">App Store</a>
+  </p>
+</body>
+</html>
